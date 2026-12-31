@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For you Ysa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <!-- SCENE 1 -->
+    <section class="scene active" id="scene1">
+
+        <div class="intro-content">
+            <p class="small-text">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1>Before the year ends...</h1>
+
+            <p class="subtitle">
+                I have something to share with you.
+            </p>
+
+            <!-- ANIMATED TURTLE -->
+<div class="turtle-flight" id="turtle">
+
+    <div class="turtle-body">
+
+        <!-- Tail -->
+        <div class="turtle-tail"></div>
+
+        <!-- Legs -->
+        <div class="turtle-leg leg-one"></div>
+        <div class="turtle-leg leg-two"></div>
+        <div class="turtle-leg leg-three"></div>
+        <div class="turtle-leg leg-four"></div>
+
+        <!-- Shell -->
+        <button class="turtle-shell" id="turtleShell"
+                onclick="turtleReaction()"
+                aria-label="Click the turtle's shell">
+            <span>✦</span>
+        </button>
+
+        <!-- Head -->
+        <div class="turtle-head">
+            <div class="turtle-eye"></div>
+            <div class="turtle-smile"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<p class="turtle-hint">Tap the little turtle's shell</p>
+
+            
+        </div>
+
+    </section>
+
+
+    <!-- SCENE 2 -->
+    <section class="scene" id="scene2">
+
+        <div class="envelope-container">
+
+            <p class="small-text">A MESSAGE FOR YOU</p>
+
+            <h1>Happy New Year!</h1>
+
+            <div class="envelope" id="envelope"
+                 onclick="openLetter()">
+
+                <div class="envelope-back"></div>
+                <div class="letter-inside"></div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+
+                <div class="seal">✦</div>
+
+            </div>
+
+            <p class="hint" id="hint">
+                Click the envelope to open your letter.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCENE 3 -->
+    <section class="scene" id="scene3">
+
+        <div class="letter-paper">
+
+            <p class="letter-date">DECEMBER 31, 2026</p>
+
+            <h2>Dear Ysa,</h2>
+
+            <div class="letter-message" id="letterMessage"></div>
+
+          
+          <!-- INFINITE LETTER PHOTO SLIDER -->
+<div class="letter-gallery">
+
+    <div class="letter-gallery-track">
+
+        <!-- FIRST SET -->
+        <div class="letter-photo">
+            <img src="1.jpeg" alt="Memory 1">
+            <p>A memory worth keeping.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="2.jpeg" alt="Memory 2">
+            <p>Little moments, big memories.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="3.jpeg" alt="Memory 3">
+            <p>Something to remember.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="4.jpeg" alt="Memory 4">
+            <p>Good times together.</p>
+        </div>
+
+        <!-- DUPLICATE SET FOR INFINITE LOOP -->
+        <div class="letter-photo">
+            <img src="1.jpeg" alt="Memory 1">
+            <p>A memory worth keeping.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="2.jpeg" alt="Memory 2">
+            <p>Little moments, big memories.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="3.jpeg" alt="Memory 3">
+            <p>Something to remember.</p>
+        </div>
+
+        <div class="letter-photo">
+            <img src="4.jpe" alt="Memory 4">
+            <p>Good times together.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<p class="signature" id="signature"></p>
+
+            <button class="main-btn replay-btn"
+                    onclick="showEnding()">
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCENE 4 -->
+    <section class="scene" id="scene4">
+
+        <div class="ending-content">
+
+            <p class="small-text">A NEW CHAPTER BEGINS</p>
+
+            <h1>Cheers to 2027!</h1>
+
+            <p>
+                More memories, more lessons, and more reasons
+                to smile.
+            </p>
+
+            <div class="fireworks">✦ ✧ ✦</div>
+
+            <button class="main-btn" onclick="location.reload()">
+                Read the letter again
+            </button>
+
+            <p class="footer">
+                Made by your tropa and a little bit thought and appreciation.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
